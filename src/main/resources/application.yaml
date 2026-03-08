@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: 03.tatianaconde
+
+  mongodb:
+    uri: mongodb+srv://tatianaconde_db_user:UFK9elYQNEIkEtqo@cluster0.t9araxv.mongodb.net/03_tatianaconde
